@@ -1,0 +1,18 @@
+.blood/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.o
+*.obj
+/cardbound
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Local secrets (API keys, Yoto credentials)
+.env
+.env.*
+!.env.example
