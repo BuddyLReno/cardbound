@@ -20,3 +20,4 @@
 # Design hillclimb evidence and council results (the agreed council settings stay tracked)
 .hillclimb/*
 !.hillclimb/config.md
+/PLANS/
