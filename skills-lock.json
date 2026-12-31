@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "agy-delegate": {
+      "commit": "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+      "computedHash": "6c69cbe5fb4339bf17d7aa69d4d582ac54a1d5d013270bfd5966d5da1660080a",
+      "skillPath": "skills/agy-delegate/SKILL.md",
+      "source": "amElnagdy/delegate-skills",
+      "sourceType": "github"
+    },
+    "claude-delegate": {
+      "commit": "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+      "computedHash": "9b1c26624a9e8314f36c2e3c2d94d314c59eb61b5bbbe0f2d9c9f8fd4a2df713",
+      "skillPath": "skills/claude-delegate/SKILL.md",
+      "source": "amElnagdy/delegate-skills",
+      "sourceType": "github"
+    },
+    "delegate-setup": {
+      "commit": "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+      "computedHash": "4734bb7aa6bb3afa009645d24f43be3f31cb435da2ac16ae324209ef3637fe37",
+      "skillPath": "skills/delegate-setup/SKILL.md",
+      "source": "amElnagdy/delegate-skills",
+      "sourceType": "github"
+    },
+    "design-hillclimb": {
+      "commit": "b339976333ea47fb85fc8483bb823443a765912c",
+      "computedHash": "9b5a349648f30b6abd7494e739215ab162c2159f2ff88013837a4591b5c96dc9",
+      "skillPath": "skills/design-hillclimb/SKILL.md",
+      "source": "amElnagdy/design-hillclimb",
+      "sourceType": "github"
+    },
+    "grok-delegate": {
+      "commit": "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+      "computedHash": "6c10f99422aeac6ec08e17e97e080ea8a535028d3de341ad71f97dfbb57d1f34",
+      "skillPath": "skills/grok-delegate/SKILL.md",
+      "source": "amElnagdy/delegate-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

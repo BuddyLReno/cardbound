@@ -1,0 +1,7 @@
+# Node runs the design-hillclimb council (.agents/skills). Cardbound itself does not need it.
+[tools]
+node = "24.24.0"
+
+[env]
+# council.mjs looks for its judge relays here before the home-directory skill folders.
+DELEGATE_SKILLS_DIR = "{{config_root}}/.agents/skills"
